@@ -1,1 +1,466 @@
-[]
+[
+  {
+    "id": "carrier-decathlon-mt500-air-50-plus-10",
+    "name": "Carrier Decathlon MT500 Air 50+10",
+    "category": "backpack",
+    "links": {
+      "shopee": "https://s.shopee.co.id/2VlPYuIbvp"
+    },
+    "specs": {
+      "volume": "50+10L",
+      "weight": "2.5 kg"
+    },
+    "shortDesc": "Carrier value for money dengan backsystem paling nyaman di kelasnya. Bisa front-load kayak koper.",
+    "whyWeRecommend": [
+      "Backsystem mendekati Osprey Atmos AG \"anti-gravity\"",
+      "Bisa front-load (packing kayak koper)",
+      "Value for money terbaik di kelasnya"
+    ],
+    "priceRange": "Rp 1.500.000 - Rp 2.000.000",
+    "tags": [
+      "carrier",
+      "value-for-money",
+      "recommended"
+    ],
+    "featured": true,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/carrier-decathlon-mt500-air-50-plus-10.webp"
+    ],
+    "thumbnail": "/images/products/carrier-decathlon-mt500-air-50-plus-10.webp"
+  },
+  {
+    "id": "jaket-windbreaker-pelvoux-lyngen-25l",
+    "name": "Jaket Windbreaker Pelvoux Lyngen 2.5L",
+    "category": "jaket",
+    "links": {
+      "shopee": "https://s.shopee.co.id/3VdwkuW4kG"
+    },
+    "specs": {
+      "waterproof": "Ya",
+      "material": "2.5L laminate",
+      "weight": "~300g"
+    },
+    "shortDesc": "Jaket windbreaker waterproof budget 200rb yang overkill banget. Compact dan benar-benar anti air.",
+    "whyWeRecommend": [
+      "Hanya 200rb dengan material waterproof beneran",
+      "Compact dan mudah dilipat",
+      "Material lebih bagus dari jaket lokal lain yang klaim waterproof"
+    ],
+    "priceRange": "Rp 200.000 - Rp 250.000",
+    "tags": [
+      "windbreaker",
+      "waterproof",
+      "budget"
+    ],
+    "featured": true,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/jaket-windbreaker-pelvoux-lyngen-25l.webp"
+    ],
+    "thumbnail": "/images/products/jaket-windbreaker-pelvoux-lyngen-25l.webp"
+  },
+  {
+    "id": "pack-liner-bleast",
+    "name": "Pack-Liner Bleast",
+    "category": "aksesoris",
+    "links": {
+      "shopee": "https://s.shopee.co.id/6puOjTCOim"
+    },
+    "specs": {
+      "material": "Nylon coated"
+    },
+    "shortDesc": "Pengganti trashbag di carrier. Bisa dipake berulang, compact, anti bocor.",
+    "whyWeRecommend": [
+      "Pengganti trashbag yang lebih awet",
+      "Bisa dipake berulang",
+      "Compact"
+    ],
+    "priceRange": "Rp 50.000 - Rp 100.000",
+    "tags": [
+      "pack-liner",
+      "dry-bag",
+      "aksesoris"
+    ],
+    "featured": false,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/pack-liner-bleast.webp"
+    ],
+    "thumbnail": "/images/products/pack-liner-bleast.webp"
+  },
+  {
+    "id": "jaket-hardshell-humblezing-yari-3l",
+    "name": "Jaket Hardshell Humblezing Yari 3L",
+    "category": "jaket",
+    "links": {
+      "shopee": "https://s.shopee.co.id/7AXH25dGp9"
+    },
+    "specs": {
+      "waterproof": "Ya",
+      "material": "3L laminate"
+    },
+    "shortDesc": "Hardshell dengan material waterproof badak dan desain cakep. Pilihan gue dibanding Pelvoux Bennevis.",
+    "whyWeRecommend": [
+      "Material waterproof kuat",
+      "Desain jauh lebih oke dari kompetitor",
+      "Hardshell sejati buat gunung tropis"
+    ],
+    "priceRange": "Rp 400.000 - Rp 600.000",
+    "tags": [
+      "hardshell",
+      "waterproof",
+      "recommended"
+    ],
+    "featured": true,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/jaket-hardshell-humblezing-yari-3l.webp"
+    ],
+    "thumbnail": "/images/products/jaket-hardshell-humblezing-yari-3l.webp"
+  },
+  {
+    "id": "tenda-naturehike-mongar-2p",
+    "name": "Tenda Naturehike Mongar 2P",
+    "category": "tenda",
+    "links": {
+      "shopee": "https://s.shopee.co.id/7pmw3aLcuh"
+    },
+    "specs": {
+      "capacity": "2 orang",
+      "material": "20D Nylon Silicone",
+      "weight": "~2.1 kg",
+      "waterproof": "3000mm+"
+    },
+    "shortDesc": "Best purchase gue. Airflow lancar, material bagus, ga pernah bocor kena badai. Pilih yang 20D!",
+    "whyWeRecommend": [
+      "Airflow sangat lancar, anti kondensasi",
+      "Material 20D lebih superior dari 210T",
+      "Ga pernah bocor kena hujan badai & angin",
+      "Floor anti tembus meski banjir di luar"
+    ],
+    "priceRange": "Rp 1.200.000 - Rp 1.800.000",
+    "tags": [
+      "tenda",
+      "double-wall",
+      "best-seller",
+      "20D"
+    ],
+    "featured": true,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/tenda-naturehike-mongar-2p.webp"
+    ],
+    "thumbnail": "/images/products/tenda-naturehike-mongar-2p.webp"
+  },
+  {
+    "id": "kompor-lwy",
+    "name": "Kompor LWY",
+    "category": "cookset",
+    "links": {
+      "shopee": "https://s.shopee.co.id/qdBa73n0l"
+    },
+    "specs": {
+      "type": "Gas canister"
+    },
+    "shortDesc": "Kompor spek nasi goreng. Api gede, irit gas, kokoh. Lo ga perlu lagi pake kompor kovar yang sering rusak.",
+    "whyWeRecommend": [
+      "Api besar, bukan api kecil kayak kompor murahan",
+      "Irit gas",
+      "Kokoh buat masak berat"
+    ],
+    "priceRange": "Rp 100.000 - Rp 200.000",
+    "tags": [
+      "kompor",
+      "gas",
+      "cookset"
+    ],
+    "featured": true,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/kompor-lwy.webp"
+    ],
+    "thumbnail": "/images/products/kompor-lwy.webp"
+  },
+  {
+    "id": "matras-egg-crate-mobi-garden",
+    "name": "Matras Egg-Crate Mobi Garden R Value 2.6",
+    "category": "mattress",
+    "links": {
+      "shopee": "https://s.shopee.co.id/8V2cpVyKhZ"
+    },
+    "specs": {
+      "rValue": "2.6",
+      "type": "Egg-crate foam",
+      "weight": "~600g"
+    },
+    "shortDesc": "Matras egg-crate foam dengan R value 2.6. Alternatif sleeping pad tiup lokal yang sering bocor.",
+    "whyWeRecommend": [
+      "R value 2.6 cukup untuk gunung tropis",
+      "Gak bakal bocor kayak sleeping pad tiup murahan",
+      "Harga jauh lebih terjangkau dari sleeping pad tiup lokal abal-abal"
+    ],
+    "priceRange": "Rp 150.000 - Rp 250.000",
+    "tags": [
+      "matras",
+      "foam",
+      "egg-crate",
+      "budget"
+    ],
+    "featured": true,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/matras-egg-crate-mobi-garden.webp"
+    ],
+    "thumbnail": "/images/products/matras-egg-crate-mobi-garden.webp"
+  },
+  {
+    "id": "trekking-pole-naturehike-duralumin",
+    "name": "Trekking Pole Naturehike Duralumin",
+    "category": "aksesoris",
+    "links": {
+      "shopee": "https://s.shopee.co.id/144hxcHuM"
+    },
+    "specs": {
+      "material": "Duralumin"
+    },
+    "shortDesc": "Trekking pole battle-tested. Gue pake bar-bar bertahun-tahun masih awet. Toko Hike N Run after salesnya juara.",
+    "whyWeRecommend": [
+      "Battle-tested, udah dipake bar-bar",
+      "Awet bertahun-tahun",
+      "After sales Hike N Run bertanggung jawab banget"
+    ],
+    "priceRange": "Rp 200.000 - Rp 350.000",
+    "tags": [
+      "trekking-pole",
+      "naturehike",
+      "recommended"
+    ],
+    "featured": true,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/trekking-pole-naturehike-duralumin.webp"
+    ],
+    "thumbnail": "/images/products/trekking-pole-naturehike-duralumin.webp"
+  },
+  {
+    "id": "kaos-kaki-thermal",
+    "name": "Kaos Kaki Thermal",
+    "category": "aksesoris",
+    "links": {
+      "shopee": "https://s.shopee.co.id/2LS1IjXFbG"
+    },
+    "specs": {
+      "type": "Thermal socks"
+    },
+    "shortDesc": "Kaos kaki thermal 20ribuan yang efektif. Buat lo yang kaki lemah kedinginan pas tidur di gunung.",
+    "whyWeRecommend": [
+      "Hanya 20ribuan",
+      "Efektif jaga suhu kaki pas tidur",
+      "Best purchase 2025"
+    ],
+    "priceRange": "Rp 20.000 - Rp 35.000",
+    "tags": [
+      "kaos-kaki",
+      "thermal",
+      "budget"
+    ],
+    "featured": false,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/kaos-kaki-thermal.webp"
+    ],
+    "thumbnail": "/images/products/kaos-kaki-thermal.webp"
+  },
+  {
+    "id": "senter-sunrei-c500",
+    "name": "Senter Sunrei C500",
+    "category": "headlamp",
+    "links": {
+      "shopee": "https://s.shopee.co.id/4LD5gaFYYn"
+    },
+    "specs": {
+      "brightness": "C500",
+      "battery": "Built-in",
+      "features": "Lampu merah"
+    },
+    "shortDesc": "Senter kecil, ringan, keliatan mewah. Ada lampu merah. Tahan 6 jam di mode sedang.",
+    "whyWeRecommend": [
+      "Kecil dan ringan",
+      "Ada lampu merah (jaga night vision)",
+      "Tahan 6 jam mode sedang"
+    ],
+    "priceRange": "Rp 150.000 - Rp 250.000",
+    "tags": [
+      "senter",
+      "sunrei",
+      "c500"
+    ],
+    "featured": false,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/senter-sunrei-c500.webp"
+    ],
+    "thumbnail": "/images/products/senter-sunrei-c500.webp"
+  },
+  {
+    "id": "headlamp-energizer-350-lumens",
+    "name": "Headlamp Energizer 350 Lumens",
+    "category": "headlamp",
+    "links": {
+      "shopee": "https://s.shopee.co.id/5fiWG4o8HP"
+    },
+    "specs": {
+      "brightness": "350 lumens",
+      "battery": "Baterai lepasan"
+    },
+    "shortDesc": "Headlamp pake baterai lepasan, bukan charge. Better than most cheap headlamps. Awet.",
+    "whyWeRecommend": [
+      "Baterai lepasan — emergency gampang ganti",
+      "Lebih awet dari headlamp charge murahan",
+      "350 lumens cukup untuk night hike"
+    ],
+    "priceRange": "Rp 100.000 - Rp 150.000",
+    "tags": [
+      "headlamp",
+      "energizer",
+      "baterai"
+    ],
+    "featured": false,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/headlamp-energizer-350-lumens.webp"
+    ],
+    "thumbnail": "/images/products/headlamp-energizer-350-lumens.webp"
+  },
+  {
+    "id": "baselayer-thermal",
+    "name": "Baselayer Thermal",
+    "category": "jaket",
+    "links": {
+      "shopee": "https://s.shopee.co.id/6AfB5GXDgH"
+    },
+    "specs": {
+      "type": "Baselayer thermal"
+    },
+    "shortDesc": "Baselayer thermal cocok buat tidur di gunung. Jaga suhu tubuh pas dingin.",
+    "whyWeRecommend": [
+      "Nyaman dipakai tidur di gunung",
+      "Jaga suhu tubuh",
+      "Harga bersahabat"
+    ],
+    "priceRange": "Rp 80.000 - Rp 150.000",
+    "tags": [
+      "baselayer",
+      "thermal"
+    ],
+    "featured": false,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/baselayer-thermal.webp"
+    ],
+    "thumbnail": "/images/products/baselayer-thermal.webp"
+  },
+  {
+    "id": "kompor-firemaple-polaris-start-x5",
+    "name": "Kompor Firemaple Polaris Start X5",
+    "category": "cookset",
+    "links": {
+      "shopee": "https://s.shopee.co.id/7pntBEdcnD"
+    },
+    "specs": {
+      "type": "Gas canister"
+    },
+    "shortDesc": "Kompor dengan panas efisien, gas lebih irit. Tahan buat masakan berat di gunung.",
+    "whyWeRecommend": [
+      "Panas efisien — gas lebih irit",
+      "Tahan buat masak berat",
+      "Brand Firemaple udah terpercaya"
+    ],
+    "priceRange": "Rp 200.000 - Rp 350.000",
+    "tags": [
+      "kompor",
+      "firemaple",
+      "gas"
+    ],
+    "featured": false,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/kompor-firemaple-polaris-start-x5.webp"
+    ],
+    "thumbnail": "/images/products/kompor-firemaple-polaris-start-x5.webp"
+  },
+  {
+    "id": "kaos-kaki-merino-wol-na-giean",
+    "name": "Kaos Kaki Merino Wol Na Giean",
+    "category": "aksesoris",
+    "links": {
+      "shopee": "https://s.shopee.co.id/151vEThWC"
+    },
+    "specs": {
+      "material": "Merino wool"
+    },
+    "shortDesc": "Kaos kaki merino wol. Jaga kaki lo ga gampang bau kaki. Pake seminggu pun sabi.",
+    "whyWeRecommend": [
+      "Merino wool — anti bau kaki",
+      "Bisa dipake berhari-hari",
+      "Nyaman dan hangat"
+    ],
+    "priceRange": "Rp 50.000 - Rp 100.000",
+    "tags": [
+      "kaos-kaki",
+      "merino",
+      "wool"
+    ],
+    "featured": false,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/kaos-kaki-merino-wol-na-giean.webp"
+    ],
+    "thumbnail": "/images/products/kaos-kaki-merino-wol-na-giean.webp"
+  },
+  {
+    "id": "sekop-ultralight-skb",
+    "name": "Sekop Ultralight (Starter Kit Berak)",
+    "category": "aksesoris",
+    "links": {
+      "shopee": "https://s.shopee.co.id/1VwbTYQcpd"
+    },
+    "specs": {
+      "weight": "Ultralight",
+      "material": "Aluminium"
+    },
+    "shortDesc": "Sekop ultralight buat darurat. Pegangannya tajem, harus dilindungin pake tali perusik.",
+    "whyWeRecommend": [
+      "Ultralight — gak bebanin carrier",
+      "Fungsional untuk darurat"
+    ],
+    "priceRange": "Rp 50.000 - Rp 100.000",
+    "tags": [
+      "sekop",
+      "ultralight",
+      "skb"
+    ],
+    "featured": false,
+    "publishedAt": "2026-07-08T00:00:00Z",
+    "updatedAt": "2026-07-08T00:00:00Z",
+    "images": [
+      "/images/products/sekop-ultralight-skb.webp"
+    ],
+    "thumbnail": "/images/products/sekop-ultralight-skb.webp"
+  }
+]

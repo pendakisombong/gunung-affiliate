@@ -18,6 +18,7 @@ const raleway = Raleway({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://gunung-affiliate.vercel.app"),
   title: {
     default: "Gunung Rekomendasi - Gear Gunung Buat Pendaki Indonesia",
     template: "%s | Gunung Rekomendasi",
