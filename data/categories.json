@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "tenda",
+    "label": "Tenda",
+    "icon": "tent",
+    "description": "Tenda 1-4 orang, double wall, flysheet penuh. Cocok untuk hujan tropis dan angin kencang di gunung Indonesia.",
+    "filterSpecs": ["capacity", "weight", "waterproof"],
+    "sortOptions": ["price-asc", "price-desc", "weight-asc", "rating-desc", "newest"]
+  },
+  {
+    "slug": "sleeping-bag",
+    "label": "Sleeping Bag",
+    "icon": "bed",
+    "description": "Sleeping bag sintetis suhu 10-20°C nyaman. Anti lembab, gampang dirawat, cocok untuk suhu gunung tropis Indonesia.",
+    "filterSpecs": ["temperatureRating", "weight", "material"],
+    "sortOptions": ["price-asc", "price-desc", "weight-asc", "rating-desc", "newest"]
+  },
+  {
+    "slug": "mattress",
+    "label": "Mattress & Pad",
+    "icon": "bed-double",
+    "description": " alas tidur biar ga kedinginan dan ga kerasan batu. Inflatable, foam, atau self-inflating.",
+    "filterSpecs": ["weight", "type"],
+    "sortOptions": ["price-asc", "price-desc", "weight-asc", "rating-desc"]
+  },
+  {
+    "slug": "backpack",
+    "label": "Carrier & Daypack",
+    "icon": "backpack",
+    "description": " Carrier 30-70L dengan raincover. Cocok untuk pendakian 1-7 hari di gunung Indonesia.",
+    "filterSpecs": ["volume", "weight", "material"],
+    "sortOptions": ["price-asc", "price-desc", "weight-asc", "rating-desc", "newest"]
+  },
+  {
+    "slug": "jaket",
+    "label": "Jaket Gunung",
+    "icon": "jacket",
+    "description": "Hardshell, softshell, windbreaker, puffy. Untuk cuaca tropis gunung: hujan-angin-panas bergantian.",
+    "filterSpecs": ["waterproof", "weight", "material"],
+    "sortOptions": ["price-asc", "price-desc", "weight-asc", "rating-desc"]
+  },
+  {
+    "slug": "sepatu",
+    "label": "Sepatu & Sandal",
+    "icon": "boot",
+    "description": "Trail runner, hiking boot, approach shoe, atau sandal gunung.最重要 adalah grip di lumpur dan batu basah.",
+    "filterSpecs": ["type", "weight", "waterproof"],
+    "sortOptions": ["price-asc", "price-desc", "weight-asc", "rating-desc"]
+  },
+  {
+    "slug": "headlamp",
+    "label": "Headlamp & Lampu",
+    "icon": "lamp",
+    "description": "Headlamp 200+ lumen, tahan air, baterai tahan lama. Penting banget buat sumpah malam atau emergency.",
+    "filterSpecs": ["brightness", "weight", "waterproof"],
+    "sortOptions": ["price-asc", "price-desc", "brightness-desc", "weight-asc"]
+  },
+  {
+    "slug": "cookset",
+    "label": "Cookset & Kompor",
+    "icon": "cooking-pot",
+    "description": "Kompor gas/alkohol, nesting cookset, mug, alat makan. Senjata utama pendaki lapar.",
+    "filterSpecs": ["weight", "type"],
+    "sortOptions": ["price-asc", "price-desc", "weight-asc", "rating-desc"]
+  },
+  {
+    "slug": "aksesoris",
+    "label": "Aksesoris",
+    "icon": "package",
+    "description": "Dry bag, trekking pole, dudukan, ponco, tas pinggang, dan lainnya. Barang kecil yang bikin perjalanan makin mantap.",
+    "filterSpecs": ["type"],
+    "sortOptions": ["price-asc", "price-desc", "rating-desc"]
+  }
+]
