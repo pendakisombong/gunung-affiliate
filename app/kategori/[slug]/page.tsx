@@ -87,8 +87,6 @@ export default async function KategoriPage({ params, searchParams }: Props) {
       <div className="flex gap-8">
         <FilterSidebar
           currentSort={sort || "newest"}
-          onSortChange={() => {}}
-          onPriceChange={() => {}}
           productCount={products.length}
         />
         <div className="flex-1 min-w-0">

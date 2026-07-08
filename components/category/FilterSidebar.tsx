@@ -1,34 +1,42 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
 import { SlidersHorizontal, X } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { SORT_OPTIONS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
 interface FilterSidebarProps {
-  minPrice?: number;
-  maxPrice?: number;
-  onPriceChange: (min?: number, max?: number) => void;
-  onSortChange: (sort: string) => void;
   currentSort: string;
   productCount: number;
 }
 
-export function FilterSidebar({
-  onPriceChange,
-  onSortChange,
-  currentSort,
-  productCount,
-}: FilterSidebarProps) {
+export function FilterSidebar({ currentSort, productCount }: FilterSidebarProps) {
+  const router = useRouter();
+  const searchParams = useSearchParams();
   const [open, setOpen] = useState(false);
-  const [localMin, setLocalMin] = useState("");
-  const [localMax, setLocalMax] = useState("");
+  const [localMin, setLocalMin] = useState(searchParams.get("minPrice") || "");
+  const [localMax, setLocalMax] = useState(searchParams.get("maxPrice") || "");
+
+  const updateUrl = (params: Record<string, string | undefined>) => {
+    const newParams = new URLSearchParams(searchParams.toString());
+    Object.entries(params).forEach(([key, value]) => {
+      if (value) newParams.set(key, value);
+      else newParams.delete(key);
+    });
+    const qs = newParams.toString();
+    router.push(qs ? `?${qs}` : window.location.pathname, { scroll: false });
+  };
+
+  const handleSort = (value: string) => {
+    updateUrl({ sort: value === "newest" ? undefined : value });
+  };
 
   const applyPrice = () => {
-    const min = localMin ? parseInt(localMin) * 1000 : undefined;
-    const max = localMax ? parseInt(localMax) * 1000 : undefined;
-    onPriceChange(min, max);
+    const min = localMin || undefined;
+    const max = localMax || undefined;
+    updateUrl({ minPrice: min, maxPrice: max });
   };
 
   const filterContent = (
@@ -41,7 +49,7 @@ export function FilterSidebar({
           {SORT_OPTIONS.map((opt) => (
             <button
               key={opt.value}
-              onClick={() => onSortChange(opt.value)}
+              onClick={() => handleSort(opt.value)}
               className={cn(
                 "block w-full text-left px-3 py-2 text-sm rounded-lg transition-all",
                 currentSort === opt.value
@@ -94,7 +102,6 @@ export function FilterSidebar({
 
   return (
     <>
-      {/* Mobile filter button */}
       <button
         onClick={() => setOpen(true)}
         className="flex items-center gap-2 px-4 py-2 rounded-xl border border-earth-300 dark:border-earth-600 text-sm font-medium text-earth-700 dark:text-earth-300 lg:hidden hover:bg-earth-50 dark:hover:bg-earth-800 transition-all"
@@ -103,10 +110,8 @@ export function FilterSidebar({
         Filter
       </button>
 
-      {/* Desktop sidebar */}
       <aside className="hidden lg:block w-64 shrink-0">{filterContent}</aside>
 
-      {/* Mobile drawer */}
       {open && (
         <div className="fixed inset-0 z-50 lg:hidden">
           <div
